@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muthu Kumar T — Python & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">MK<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-name reveal">
+        Muthu<br/><span class="outline-text">Kumar</span> 
+      </h1>
+      <p class="hero-tagline reveal">
+        Python Developer &nbsp;·&nbsp; AI Enthusiast &nbsp;·&nbsp; Web Developer
+      </p>
+      <p class="hero-sub reveal">
+        I build intelligent systems and beautiful web experiences — from real-time computer vision apps to clean, responsive frontends.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-ghost">Let's Connect</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card reveal-right">
+        <div class="code-header">
+          <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+          <span class="code-filename">muthu.py</span>
+        </div>
+        <pre class="code-body"><span class="kw">class</span> <span class="cls">MuthuKumar</span>:
+  name <span class="op">=</span> <span class="str">"Muthu Kumar T"</span>
+  role <span class="op">=</span> <span class="str">"Python Developer"</span>
+  skills <span class="op">=</span> [
+    <span class="str">"Python"</span>, <span class="str">"OpenCV"</span>,
+    <span class="str">"HTML/CSS/JS"</span>,
+    <span class="str">"MySQL"</span>, <span class="str">"TensorFlow"</span>
+  ]
+
+  <span class="kw">def</span> <span class="fn">greet</span>(self):
+    <span class="kw">return</span> <span class="str">"Let's build something"</span> <span class="op">+</span>
+           <span class="str">" amazing 🚀"</span></pre>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="section-label">About Me</div>
+          <h2 class="section-title">Turning ideas into<br/><em>working code</em></h2>
+          <p class="about-text">
+            I'm a Computer Science & Engineering graduate (BE, CGPA 7.5) from PSN Engineering College with a strong foundation in Python, machine learning, and frontend development.
+          </p>
+          <p class="about-text">
+            My work spans real-time computer vision systems, automated data pipelines, and responsive web applications. I combine analytical thinking with clean, maintainable code to deliver solutions that actually work.
+          </p>
+          <div class="about-langs">
+            <div class="lang-tag"><i class="fa-solid fa-language"></i> Tamil</div>
+            <div class="lang-tag"><i class="fa-solid fa-language"></i> English</div>
+          </div>
+        </div>
+        <div class="about-right reveal-right">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card accent-card">
+              <span class="stat-num">7.5</span>
+              <span class="stat-label">CGPA (BE CSE)</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">1</span>
+              <span class="stat-label">AI Internship</span>
+            </div>
+            <div class="stat-card accent-card">
+              <span class="stat-num">6+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">What I Know</div>
+        <h2 class="section-title">Skills & <em>Technologies</em></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap python">
+            <i class="fa-brands fa-python"></i>
+          </div>
+          <h3>Python</h3>
+          <p>Core programming, scripting, automation, and AI/ML workflows</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap cv">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <h3>OpenCV & MediaPipe</h3>
+          <p>Real-time computer vision, pose detection, image processing</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap web">
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <h3>HTML / CSS</h3>
+          <p>Responsive layouts, animations, modern CSS design systems</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap js">
+            <i class="fa-brands fa-js"></i>
+          </div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, ES6+, interactive UI, event-driven logic</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap ml">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3>ML & Data Science</h3>
+          <p>NumPy, Pandas, Scikit-learn, TensorFlow — model building & evaluation</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="72"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap db">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <h3>MySQL</h3>
+          <p>Database design, CRUD operations, integration with Python apps</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">What I've Built</div>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-number">01</div>
+          <div class="project-icon"><i class="fa-solid fa-shirt"></i></div>
+          <h3 class="project-title">Virtual Trial Room</h3>
+          <p class="project-desc">
+            A real-time virtual clothing fitting system that uses webcam input for pose detection, allowing users to try on clothes digitally without physical contact.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fa-solid fa-check"></i> Real-time body landmark detection via MediaPipe</li>
+            <li><i class="fa-solid fa-check"></i> Dynamic image resizing & overlay alignment</li>
+            <li><i class="fa-solid fa-check"></i> Optimized webcam frame pipeline</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>OpenCV</span><span>MediaPipe</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal featured-card">
+          <div class="project-number">02</div>
+          <div class="project-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h3 class="project-title">Face Recognition Attendance</h3>
+          <p class="project-desc">
+            An automated attendance management system that identifies registered students via real-time face recognition and logs their presence to a MySQL database.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fa-solid fa-check"></i> Real-time face detection & recognition</li>
+            <li><i class="fa-solid fa-check"></i> MySQL auto-logging, ~80% time saved</li>
+            <li><i class="fa-solid fa-check"></i> Image preprocessing for varied lighting</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>OpenCV</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">03</div>
+          <div class="project-icon"><i class="fa-solid fa-code"></i></div>
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-desc">
+            A fully responsive, mobile-first developer portfolio with smooth animations, modern typography, and clean component design — built from scratch.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fa-solid fa-check"></i> Mobile & desktop responsive layout</li>
+            <li><i class="fa-solid fa-check"></i> CSS animations & hover interactions</li>
+            <li><i class="fa-solid fa-check"></i> Improved professional online presence</li>
+          </ul>
+          <div class="project-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Work History</div>
+        <h2 class="section-title">Internship <em>Experience</em></h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Python for AI Intern</h3>
+                <p class="tl-company"><i class="fa-solid fa-building"></i> Infosmite Technologies</p>
+              </div>
+              <div class="tl-badge">3-6 months</div>
+            </div>
+            <div class="tl-bullets">
+              <div class="tl-bullet">
+                <i class="fa-solid fa-terminal"></i>
+                <p>Applied NumPy, Pandas, Scikit-learn, and TensorFlow to build, train, and evaluate machine learning models on real-world datasets.</p>
+              </div>
+              <div class="tl-bullet">
+                <i class="fa-solid fa-layer-group"></i>
+                <p>Executed full ML pipelines: data collection, preprocessing, feature engineering, model training, and performance evaluation.</p>
+              </div>
+              <div class="tl-bullet">
+                <i class="fa-solid fa-chart-line"></i>
+                <p>Delivered mini-projects in predictive analytics and data classification to strengthen applied AI and problem-solving skills.</p>
+              </div>
+            </div>
+            <div class="tl-tags">
+              <span>Python</span><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>TensorFlow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-title">Let's work<br/><em>together</em></h2>
+          <p class="contact-sub">
+            I'm actively looking for fresher software developer roles. If you have an opportunity or just want to say hi — my inbox is open.
+          </p>
+          <div class="contact-info">
+            <a href="mailto:muthukumarff46@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="ci-label">Email</span>
+                <span class="ci-value">muthukumarff46@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919344591433" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="ci-label">Phone</span>
+                <span class="ci-value">+91 93445 91433</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="ci-label">Location</span>
+                <span class="ci-value">Tirunelveli, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required/>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required/>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Job Opportunity / Collaboration"/>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">MK<span class="dot">.</span></div>
+        <p class="footer-tagline">Fresher Python & Web Developer · Tirunelveli, TN</p>
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:muthukumarff46@gmail.com" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+        <p class="footer-copy">© 2025 Muthu Kumar T. Built with ❤️ using HTML, CSS & JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
